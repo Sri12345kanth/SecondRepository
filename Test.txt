@@ -1,1 +1,1 @@
-Hello Welcome to Git Tutorial.
+Hello Welcome to Git Tutorial. Next video we will discuss Gt commit push commands.
